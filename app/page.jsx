@@ -1,7 +1,7 @@
-import { Suspense } from 'react';
-import ConfettiLoader from './confetti-loader';
-import ContentCount from './content-count';
-import ContentCountErrorBoundary from './content-count-error-boundary';
+import { Suspense } from "react";
+import ConfettiLoader from "./confetti-loader";
+import ContentCount from "./content-count";
+import ContentCountErrorBoundary from "./content-count-error-boundary";
 
 // O fetch ocorre em content-count.jsx; revalidamos lá também.
 export const revalidate = 60;
@@ -18,8 +18,9 @@ export default function Home() {
 
         <h1 id="page-title">Em Construção</h1>
         <p className="construction-message">
-          Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem
-          trabalha com tecnologia e precisa consumir conteúdos com valor concreto.
+          Estamos neste exato momento reconstruindo o TabNews, um lugar na
+          internet para quem trabalha com tecnologia e precisa consumir
+          conteúdos com valor concreto.
         </p>
 
         {/*

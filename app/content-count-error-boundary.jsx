@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import { Component } from 'react';
+import { Component } from "react";
 
 export default class ContentCountErrorBoundary extends Component {
   constructor(props) {

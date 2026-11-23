@@ -1,13 +1,13 @@
-import './global.css';
+import "./global.css";
 
 export const metadata = {
-  title: 'TabNews — Em Construção',
+  title: "TabNews — Em Construção",
   description:
-    'Estamos reconstruindo o TabNews, um lugar na internet para conteúdos de tecnologia com valor concreto.',
+    "Estamos reconstruindo o TabNews, um lugar na internet para conteúdos de tecnologia com valor concreto.",
 };
 
 export const viewport = {
-  width: 'device-width',
+  width: "device-width",
   initialScale: 1,
 };
 
