@@ -6,6 +6,7 @@
 - Rotas e layouts ficam em `app/`; o layout raiz é `app/layout.jsx` e os estilos globais ficam em `app/global.css`.
 - Consulte `package.json` para dependências e scripts; use o lockfile existente ao instalar ou atualizar dependências.
 - Use `npm run dev` para desenvolvimento, `npm run build` para validar a compilação e `npm start` para executar o build de produção.
+- Use `npm test` para rodar os testes do Vitest em `tests/`; o comando faz o build, sobe o servidor e o desliga no fim.
 - O ESLint usa a configuração flat do Next.js em `eslint.config.mjs`; execute `npm run lint`.
 - O Prettier é configurado em `.prettierrc.json`; use `npm run format` para formatar e `npm run format:check` para validar.
 
