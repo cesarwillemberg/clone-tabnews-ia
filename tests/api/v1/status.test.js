@@ -26,10 +26,6 @@ describe("GET /api/v1/status", () => {
     );
   });
 
-  test("responde sem erro", async () => {
-    await fetch(`${baseUrl}/api/v1/status`);
-  });
-
   test("retorna a hora atual a cada requisição", async () => {
     const first = await (await fetch(`${baseUrl}/api/v1/status`)).json();
     await new Promise((resolve) => setTimeout(resolve, 20));

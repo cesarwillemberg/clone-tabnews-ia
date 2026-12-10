@@ -17,7 +17,7 @@ export async function GET() {
       updated_at: new Date().toISOString(),
       dependencies: {
         database: {
-          version: "16.0",
+          version: version.rows[0].server_version,
           max_connections: Number(maxConnections.rows[0].max_connections),
           opened_connections: openedConnections.rows[0].count,
         },
