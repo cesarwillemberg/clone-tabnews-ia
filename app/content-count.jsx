@@ -1,5 +1,7 @@
+// Sem `strategy`, a API usa `relevant`, que só conta os destaques dos
+// últimos 7 dias. `new` conta todas as publicações.
 const CONTENTS_API_URL =
-  "https://www.tabnews.com.br/api/v1/contents?per_page=1&page=1";
+  "https://www.tabnews.com.br/api/v1/contents?per_page=1&page=1&strategy=new";
 
 async function getPublishedContentCount() {
   const response = await fetch(CONTENTS_API_URL);
