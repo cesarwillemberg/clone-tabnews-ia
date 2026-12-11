@@ -11,6 +11,17 @@ npm run dev
 
 Para validar a versão de produção, use `npm run build` e `npm start`.
 
+## Banco de dados local
+
+O Postgres roda no Docker com as credenciais de `.env.development`:
+
+```bash
+docker compose up -d --wait
+docker compose down
+```
+
+O banco fica disponível em `localhost:5432`, e os dados são mantidos no volume `postgres-data` entre execuções.
+
 ## Testes
 
 ```bash
