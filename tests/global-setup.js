@@ -63,7 +63,21 @@ async function stopServer(child) {
   }
 }
 
+// Carrega as credenciais do banco local. Variáveis já definidas no ambiente
+// (como no CI) têm prioridade sobre o arquivo.
+function loadDevelopmentEnv() {
+  try {
+    process.loadEnvFile(".env.development");
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      throw error;
+    }
+  }
+}
+
 export default async function setup(project) {
+  loadDevelopmentEnv();
+
   const port = await getFreePort();
   const baseUrl = `http://127.0.0.1:${port}`;
 
