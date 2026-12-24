@@ -27,6 +27,8 @@ jobs:
 
       - run: npm run build
 
+      - run: cp .env.example .env.development
+
       - run: docker compose up -d --wait
 
       - run: npm test
