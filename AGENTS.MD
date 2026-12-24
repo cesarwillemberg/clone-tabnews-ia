@@ -11,6 +11,13 @@
 - O ESLint usa a configuração flat do Next.js em `eslint.config.mjs`; execute `npm run lint`.
 - O Prettier é configurado em `.prettierrc.json`; use `npm run format` para formatar e `npm run format:check` para validar.
 
+## Fluxo de trabalho (GitHub Flow)
+
+- Sempre parta da branch `main` atualizada (`git checkout main` e `git pull`) antes de criar uma branch de feature.
+- Crie branches de feature com nomes descritivos a partir da `main`.
+- Faça commits focados, abra um Pull Request para a `main` e faça o merge somente após a aprovação e os testes passarem.
+- Após o merge, apague a branch local e a remota (`git branch -d <branch>` e `git push origin --delete <branch>`).
+
 ## Convenções
 
 - Prefira componentes de servidor. Use Client Components somente quando forem necessários estado, eventos ou APIs do navegador.
