@@ -27,7 +27,17 @@ jobs:
 
       - run: npm run build
 
-      - run: cp .env.example .env.development
+      - name: Gera .env.development efêmero
+        run: |
+          umask 077
+          POSTGRES_PASSWORD="$(openssl rand -hex 24)"
+          cat > .env.development <<EOF
+          POSTGRES_HOST=localhost
+          POSTGRES_PORT=5432
+          POSTGRES_USER=ci_user
+          POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+          POSTGRES_DB=ci_db
+          EOF
 
       - run: docker compose -f compose.yaml -f docker-compose.ci.yml up -d --wait
 
