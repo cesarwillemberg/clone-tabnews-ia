@@ -6,9 +6,9 @@
 - Rotas e layouts ficam em `app/`; o layout raiz é `app/layout.jsx` e os estilos globais ficam em `app/global.css`.
 - Consulte `package.json` para dependências e scripts; use o lockfile existente ao instalar ou atualizar dependências.
 - Use `npm run dev` para desenvolvimento, `npm run build` para validar a compilação e `npm start` para executar o build de produção.
-- Use `npm test` para rodar os testes do Vitest em `tests/`; o comando faz o build, sobe o servidor e o desliga no fim.
+- Use `npm test` para rodar os testes do Vitest em `tests/`; o comando faz o build, sobe o servidor e o desliga no fim. O `expect.requireAssertions` está ativado, então cada teste precisa executar ao menos uma asserção.
 - O banco de dados local é o Postgres do `compose.yaml`, com credenciais em `.env.development`; use `docker compose up -d --wait` para subir e `docker compose down` para desligar. O acesso ao banco fica em `infra/database.js`. Quando a variável `DATABASE_URL` está definida (ex.: Preview no Vercel com Neon), ela é preferida às credenciais separadas e a conexão usa SSL.
-- O ESLint usa a configuração flat do Next.js em `eslint.config.mjs`; execute `npm run lint`.
+- O ESLint usa a configuração flat do Next.js em `eslint.config.mjs`, com as regras recomendadas do JavaScript (`@eslint/js`) e do Vitest, incluindo o bloqueio de mocks nos testes; execute `npm run lint`.
 - O Prettier é configurado em `.prettierrc.json`; use `npm run format` para formatar e `npm run format:check` para validar.
 
 ## Fluxo de trabalho (GitHub Flow)
