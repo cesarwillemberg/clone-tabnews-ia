@@ -1,5 +1,8 @@
 {
   "name": "clone-tabnews-ia",
+  "engines": {
+    "node": "26"
+  },
   "version": "1.0.0",
   "private": true,
   "scripts": {
